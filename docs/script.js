@@ -72,14 +72,14 @@ document.querySelectorAll(".section, .banner, .book, .teach-card, .papers li").f
         const b = nodes[j];
         const d = Math.hypot(a.x - b.x, a.y - b.y);
         if (d < link) {
-          ctx.strokeStyle = `rgba(127, 209, 230, ${0.18 * (1 - d / link)})`;
+          ctx.strokeStyle = `rgba(34, 211, 238, ${0.2 * (1 - d / link)})`;
           ctx.lineWidth = dpr * 0.8;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
       }
       const dm = Math.hypot(a.x - mouse.x * dpr, a.y - mouse.y * dpr);
       const near = dm < 160 * dpr;
-      ctx.fillStyle = a.hot || near ? "rgba(255, 122, 69, 0.9)" : "rgba(243, 238, 228, 0.5)";
+      ctx.fillStyle = a.hot || near ? "rgba(167, 139, 250, 0.95)" : "rgba(186, 230, 253, 0.55)";
       ctx.beginPath(); ctx.arc(a.x, a.y, near ? a.r * 1.8 : a.r, 0, Math.PI * 2); ctx.fill();
     }
     requestAnimationFrame(tick);
