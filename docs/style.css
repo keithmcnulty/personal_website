@@ -283,7 +283,7 @@ h3 { font: 600 1.2rem/1.35 var(--display); letter-spacing: -0.015em; }
 
 /* FEATURED COURSE */
 .course-card {
-  position: relative; overflow: hidden; margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  position: relative; overflow: hidden; margin-bottom: 2rem;
   display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 4rem); align-items: center;
   padding: clamp(2rem, 4vw, 3.2rem); border-radius: 20px;
   border-color: rgba(167, 139, 250, 0.3);
